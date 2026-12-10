@@ -47,5 +47,5 @@ O **Gradient Boosting** foi selecionado como modelo central do simulador por apr
 
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/biancamtardeli/Predicao-Maratonas.git](https://github.com/biancamtardeli/Predicao-Maratonas.git)
-   cd Predicao-Maratonas
+   git clone [https://github.com/biancamtardeli/Predicao_equipes_maratonas.git](https://github.com/biancamtardeli/Predicao_equipes_maratonas.git)
+   cd Predicao_equipes_maratonas
